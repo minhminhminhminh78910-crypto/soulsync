@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: "Nunito", sans-serif;
+    background: linear-gradient(135deg, #e8f4fd 0%, #ede8f5 50%, #e6f4f1 100%);
+    min-height: 100vh;
+    color: #2d2d3a;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+}
+
+@layer utilities {
+  .glass {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+
+  .glass-soft {
+    background: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+
+  .gradient-soul {
+    background: linear-gradient(135deg, #e8f4fd 0%, #ede8f5 50%, #e6f4f1 100%);
+  }
+
+  .gradient-purple {
+    background: linear-gradient(135deg, #7c6bc9, #9b8bd4);
+  }
+
+  .gradient-blue {
+    background: linear-gradient(135deg, #5ba3d4, #7ab8e0);
+  }
+
+  .text-gradient {
+    background: linear-gradient(135deg, #7c6bc9, #5ba3d4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: #ddd3ef;
+    border-radius: 2px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb:hover {
+    background: #9b8bd4;
+  }
+}
